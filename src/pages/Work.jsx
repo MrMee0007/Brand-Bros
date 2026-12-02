@@ -466,7 +466,6 @@ const WorkCard = memo(({ item, index, inView, onPlay }) => {
           <p className="text-[9px] uppercase tracking-[0.15em] text-white/40">
             {item.client}
           </p>
-          <h3 className="text-white font-semibold text-sm mt-0.5">{item.title}</h3>
           <p className="text-[#F5C200] text-xs mt-1">{metric}</p>
         </div>
       </div>
@@ -632,9 +631,10 @@ export default function Work() {
                 <span className="text-[9px] uppercase tracking-[0.25em] text-[#F5C200] font-bold">
                   {modal.tag}
                 </span>
-                <h3 className="font-heading text-2xl text-white mt-1">{modal.title}</h3>
                 <p className="text-[#F5C200] text-sm mt-0.5">{getWorkMetric(modal.id)}</p>
-                <p className="text-white/40 text-xs mt-1">{modal.client}</p>
+                <p className="text-white/40 text-xs mt-1">
+                  {modal.client}
+                </p>
               </div>
             </motion.div>
           </motion.div>
